@@ -1,6 +1,38 @@
-MIT License
+© 2024 UiPath
 
-Copyright (c) 2026 Marian Platonov
+Use of this product is subject to the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License. You may obtain a
+copy of the License at https://www.apache.org/licenses/LICENSE-2.0.
+
+Unless required by applicable law or agreed to in writing, software distributed under
+the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF
+ANY KIND, either express or implied. See the License for the specific language
+governing permissions and limitations under the License.
+
+For any questions, contact us at contractnotice@uipath.com
+
+UiPath refers to UiPath SRL with headquarters at 4 Vasile Alecsandri Str. and
+11 Constantin Daniel Str., Building A, floors 5 and 6, District 1, Bucharest 010639,
+Romania and UiPath Inc. with principal place of business: One Vanderbilt Ave.,
+60th floor, New York, NY, 10017, United States.
+
+---
+
+THIRD-PARTY NOTICES
+
+This product includes the following third-party software components:
+
+1. CTkScrollableDropdown
+   Author: Akash Bora
+   License: MIT License
+   Source: https://github.com/Akascape/CTkScrollableDropdown
+
+2. Text File Compare (CompareFiles)
+   Author: Yasser Elsayed
+   License: MIT License (© 2016 Yasser Elsayed)
+   Source: https://github.com/yelsayed/compare_text_files
+
+MIT License text:
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
