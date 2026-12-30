@@ -16,6 +16,8 @@ A Windows desktop application that brings together tools for working with UiPath
 
 ## Screenshots
 
+See [screenshots of all 61 tools](SCREENSHOTS.md).
+
 Select an image to see it full size.
 
 <table>
