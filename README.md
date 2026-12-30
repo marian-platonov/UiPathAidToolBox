@@ -14,6 +14,24 @@ A Windows desktop application that brings together tools for working with UiPath
 | **Troubleshooting** | Crash and hang dumps, Services Manager, Schannel + CAPI2 capture, hostname and proxy checks |
 | **Utilities** | JSON editor, text comparison, PDF tools, screen recorder, GUID generator |
 
+## Tool structure
+
+```mermaid
+flowchart TD
+    app["UiPath AidToolBox"]
+    app --> packages["<b>Packages</b><br/>Upload packages"]
+    app --> libraries["<b>Libraries</b><br/>Install, upload and check"]
+    app ---> misc["<b>Miscellaneous</b>"]
+    app --> help["<b>Help menu</b><br/>Local documentation<br/>Check for updates<br/>About"]
+
+    misc --> m1["<b>Main tabs</b><br/>Check system, Check network<br/>Services Manager, Error Lookup<br/>Extract logs"]
+    misc --> t["<b>More applications: troubleshooting</b><br/>Dumps and process tools<br/>File lock and signature checks<br/>Event and installer logs<br/>TLS, SMTP, RDP, group policy"]
+    misc --> u["<b>More applications: UiPath tools</b><br/>Robot and workflow log analyzers<br/>Configurators and generators<br/>XAML, JSON and XML utilities<br/>Audit logs, profiling, message size"]
+    misc --> g["<b>More applications: utilities</b><br/>Text, JSON, JWT and regex<br/>PDF, image and QR tools<br/>Passwords and GUIDs<br/>Screen recorder, disk and file search"]
+```
+
+The groups under **More applications** are arranged here by purpose. [SCREENSHOTS.md](SCREENSHOTS.md) shows each tool.
+
 ## Screenshots
 
 See [screenshots of all 61 tools](SCREENSHOTS.md).
@@ -51,7 +69,22 @@ Select an image to see it full size.
 3. Run `UiPathAidToolBox.exe`.
 4. On first launch, read and accept the License Agreement.
 
-The full documentation opens from **Help → Help** inside the application.
+## Documentation
+
+The documentation is included in the download and opens in your web browser. You can open it in either of these ways:
+
+- In the application, select **Help → Help** (or press `Ctrl+Alt+I`).
+- In the folder where you extracted the zip file, open `documentation\home.html`.
+
+```text
+UiPathAidToolBox_vX_X_X\
+├── UiPathAidToolBox.exe     the application
+├── documentation\
+│   └── home.html            start page of the documentation
+├── scripts\                 scripts used by the tools
+├── tools\                   bundled third-party utilities
+└── images\                  icons and pictures used by the application
+```
 
 ## Check for updates
 
