@@ -14,6 +14,25 @@ A Windows desktop application that brings together tools for working with UiPath
 | **Troubleshooting** | Crash and hang dumps, Services Manager, Schannel + CAPI2 capture, hostname and proxy checks |
 | **Utilities** | JSON editor, text comparison, PDF tools, screen recorder, GUID generator |
 
+## Screenshots
+
+Select an image to see it full size.
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><a href="screenshots/home.png"><img src="screenshots/home.png" alt="Home screen"></a><br><sub>Home: Packages, Libraries and Miscellaneous</sub></td>
+<td align="center" valign="top" width="50%"><a href="screenshots/upload-libraries.png"><img src="screenshots/upload-libraries.png" alt="Upload libraries page"></a><br><sub>Upload libraries with a choice of authentication</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="screenshots/check-network.png"><img src="screenshots/check-network.png" alt="Check network page"></a><br><sub>Network, proxy and certificate checks</sub></td>
+<td align="center" valign="top" width="50%"><a href="screenshots/event-log-viewer.png"><img src="screenshots/event-log-viewer.png" alt="Windows Event Log Viewer"></a><br><sub>Windows Event Log Viewer with filtering and export</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="screenshots/profiling-viewer.png"><img src="screenshots/profiling-viewer.png" alt="UiPath Profiling Viewer"></a><br><sub>Profiling Viewer for Studio execution files</sub></td>
+<td align="center" valign="top" width="50%"><a href="screenshots/pdf-tool-hub.png"><img src="screenshots/pdf-tool-hub.png" alt="PDF Tool Hub"></a><br><sub>PDF Tool Hub, running locally in the browser</sub></td>
+</tr>
+</table>
+
 ## Prerequisites
 
 - 64-bit Windows.
